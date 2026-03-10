@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Pop Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Homepage -->
+<div id="home">
+    <h1>🫧 Bubble Pop Game</h1>
+    <div class="menu">
+        <button onclick="startGame(1)">Level 1</button>
+        <button onclick="startGame(2)">Level 2</button>
+        <button onclick="startGame(3)">Level 3</button>
+        <button onclick="startGame(4)">Level 4</button>
+    </div>
+    <h3>High Score : <span id="highScore">0</span></h3>
+    <button onclick="toggleSound()">🔊 Sound On//Off</button>
+
+    <!-- Footer: Name + Date -->
+    <div class="footer">
+        <p>Created by Nur | 2026-03-10</p>
+    </div>
+</div>
+
+<!-- Game Screen -->
+<div id="game" class="hide">
+    <div class="topbar">
+        Score : <span id="score">0</span>
+        Time : <span id="time">30</span>
+        Level : <span id="level"></span>
+    </div>
+    <div id="gameArea"></div>
+    <div class="buttons">
+        <button onclick="pauseGame()">Pause</button>
+        <button onclick="restartGame()">Restart</button>
+    </div>
+</div>
+
+<audio id="bgMusic" src="pop.mp3" loop autoplay></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
